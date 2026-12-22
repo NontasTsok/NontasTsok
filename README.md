@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
+> **Note:** This is my personal GitHub account. Everything here is personal projects and experiments, and nothing here is related to my employer or my work there. Views are my own.
 
 ## 📊 GitHub Stats
 ![Profile Views](https://komarev.com/ghpvc/?username=NontasTsok&color=blue)
